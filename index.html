@@ -163,28 +163,43 @@
     </section>
 
 <div class="no-print md:sticky md:top-0 z-50">
-      <header class="bg-midnight/95 border-b border-cyanAccent/30 px-4 py-3">
+<header class="bg-midnight/95 border-b border-cyanAccent/30 px-4 py-3">
         <div
           class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-3"
         >
-          <div
-            class="flex items-center space-x-3 cursor-pointer"
-            onclick="switchTab('beranda')"
-          >
-            <div
-              class="w-10 h-10 rounded-xl bg-gradient-to-tr from-cyanAccent to-freshTeal flex items-center justify-center text-xl shadow-lg"
-            >
-              🎬
+          <!-- KIRI ATAS: Logo Unila / FKIP / TI -> lalu Logo StudioAdventure -->
+          <div class="flex flex-wrap items-center gap-3 sm:gap-4">
+            <div class="flex items-center">
+              <img
+                src="LOGO.png"
+                alt="Logo Universitas Lampung - FKIP Teknologi Informasi"
+                class="h-10 sm:h-12 w-auto object-contain select-none"
+              />
             </div>
-            <div>
-              <h1 class="text-lg font-bold tracking-wide text-warmWhite">
-                Studio<span class="text-cyanAccent">Adventure</span>
-              </h1>
-              <p class="text-sm text-cyanAccent/80">
-                Alur Kerja Produksi Multimedia - DKV
-              </p>
+
+            <span class="hidden sm:block h-8 w-px bg-slate-700/80"></span>
+
+            <div
+              class="flex items-center space-x-3 cursor-pointer"
+              onclick="switchTab('beranda')"
+            >
+              <div
+                class="w-10 h-10 rounded-xl bg-gradient-to-tr from-cyanAccent to-freshTeal flex items-center justify-center text-xl shadow-lg shrink-0"
+              >
+                🎬
+              </div>
+              <div>
+                <h1 class="text-lg font-bold tracking-wide text-warmWhite">
+                  Studio<span class="text-cyanAccent">Adventure</span>
+                </h1>
+                <p class="text-sm text-cyanAccent/80">
+                  Alur Kerja Produksi Multimedia - DKV
+                </p>
+              </div>
             </div>
           </div>
+
+          <!-- TENGAH: Status Level & XP -->
           <div
             class="flex items-center gap-3 bg-slate-900/90 border border-slate-700 px-4 py-1.5 rounded-full text-sm"
           >
@@ -202,6 +217,8 @@
             ><span id="nav-player-xp" class="font-bold text-warmWhite">0</span
             ><span class="text-sm text-slate-300">XP</span>
           </div>
+
+          <!-- KANAN ATAS: Audio & Keluar -->
           <div class="flex items-center space-x-2">
             <button
               id="btn-audio-toggle"
@@ -239,7 +256,7 @@
           </div>
         </div>
       </header>
-      <nav class="bg-slate-900 border-b border-slate-800 px-4 py-2">
+            <nav class="bg-slate-900 border-b border-slate-800 px-4 py-2">
         <div
           id="nav-tabs"
           class="max-w-7xl mx-auto flex flex-wrap gap-1 text-sm font-semibold"
